@@ -1,5 +1,13 @@
 Types for writing a maintainable shell script. 
 
+- Make script exit when fails 
+``` $set -o/-e ```
+- Use double quotes to reference variables 
+``` "$name" instead of $name ```
+- Use function
+- Use = instead of == (They are same in bash)
+- Use uppercase for env var and lowercase for custom var
+
 ## Debugging script
 ### Types of debug mode
 * `-v` -> verbose, show all lines in script while they are read. 
